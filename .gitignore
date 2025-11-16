@@ -1,0 +1,7 @@
+.DS_Store
+.env
+files/
+plugins/
+settings/
+themes/
+summary_layout_test.sh
